@@ -37,6 +37,9 @@ if __name__ == "__main__":
         # Clean
         ventas = limpiar_ventas(ventas)
 
+        print("\n===== DATOS DESPUÉS DE LA LIMPIEZA =====")
+        print(ventas.head())
+
         logging.info(f"Clean: {len(ventas)} filas después de limpiar")
         print(f"Clean: {len(ventas)} filas después de limpiar")
 
@@ -55,6 +58,9 @@ if __name__ == "__main__":
             metas
         )
 
+        print("\n===== DATOS DESPUÉS DE LA TRANSFORMACIÓN =====")
+        print(ventas.head())
+        
         logging.info(f"Transform: {len(ventas)} filas transformadas")
         print(f"Transform: {len(ventas)} filas transformadas")
 
@@ -89,16 +95,16 @@ if __name__ == "__main__":
 
     while True:
 
-        print("\n===== CONSULTAS ANALÍTICAS =====")
-        print("1. Producto más vendido por tienda")
-        print("2. Tienda más visitada")
+        print("\n===== CONSULTAS ANALITICAS =====")
+        print("1. Producto mas vendido por tienda")
+        print("2. Tienda mas visitada")
         print("3. Ingresos por tienda")
-        print("4. Mes más visitado")
+        print("4. Mes mas visitado")
         print("5. Ingresos por mes")
-        print("6. Región más visitada")
+        print("6. Region mas visitada")
         print("0. Salir")
 
-        opcion = input("Seleccione una opción: ")
+        opcion = input("Seleccione una opcion: ")
 
         if opcion == "1":
             producto_top_por_tienda()
